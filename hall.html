@@ -41,7 +41,7 @@ input{cursor:text}
 :root{color-scheme:dark;background:#060504}
 body{background:#1a1612;color:#f0e4c6;font:19px/1.55 Alegreya,Georgia,serif}
 .wait{overflow:hidden}
-h1,.btn,.wall a{font-family:"Lord Of Maps Web","IM Fell English",Georgia,serif}
+h1,.btn,.niche{font-family:"Lord Of Maps Web","IM Fell English",Georgia,serif}
 header{position:relative;height:min(820px,100svh);min-height:540px;overflow:hidden}
 .hallway{position:absolute;inset:0;width:100%;height:100%}
 h1{position:relative;text-align:center;font-size:clamp(50px,7.6vw,108px);padding:clamp(28px,6vh,60px) 16px 0;color:#fff;text-shadow:0 2px 18px #000,0 0 4px #000}
@@ -55,7 +55,7 @@ main>section{position:relative}
 .broken{clip-path:polygon(0 0,100% 0,100% 33%,78% 34.4%,62% 33.2%,40% 35.3%,22% 34%,0 35%,0 46%,18% 44.6%,34% 46.8%,58% 45.2%,80% 47%,100% 45.6%,100% 100%,0 100%)}
 .crack{position:absolute;left:8%;width:84%;aspect-ratio:100/260;height:auto}
 .vein{position:absolute;top:0;left:var(--p);width:calc(100% - 2*var(--p));height:100%;fill:none}.vein path{vector-effect:non-scaling-stroke;stroke:#dfeeff;stroke-width:2}.vein .ore{stroke:#4d5259}.vein .halo{stroke-width:9;opacity:.22}
-.shine{opacity:.4}.lamp .shine{--m:radial-gradient(circle at calc(var(--lx,50vw) - var(--sx,0px)) calc(var(--ly,50vh) - var(--sy,0px)),#000 60px,transparent 340px);opacity:1;-webkit-mask-image:var(--m);mask-image:var(--m)}
+.shine{opacity:.4}.lamp .shine{--m:radial-gradient(circle at var(--x,50%) var(--y,0px),#000 60px,transparent 340px);opacity:1;-webkit-mask-image:var(--m);mask-image:var(--m)}
 .wall{position:relative;max-width:1240px;margin:0 auto;display:grid;grid-template-columns:repeat(3,1fr);gap:44px}
 .wall div{display:flex;flex-direction:column;justify-content:space-between;gap:44px}
 .niche{display:block;position:relative;text-decoration:none;font-size:23px;line-height:1.2;text-align:center;border:22px solid #4a443a;border-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='90' height='90'%3E%3Cpath fill='%234a443a' d='M0 0H90V90H0z'/%3E%3Cg fill='none' stroke='%237d7667' stroke-width='2'%3E%3Cpath d='M1 1H89V89H1z'/%3E%3Cpath d='M28 28H62V62H28z'/%3E%3Cpath d='M5 25V5H25V15H15V25zM65 5H85V25H75V15H65zM5 65H15V75H25V85H5zM75 65H85V85H65V75H75z'/%3E%3Cpath stroke='%2328241f' d='M30 9H60M30 15L37.500 21 45 15 52.500 21 60 15M30 81H60M30 75L37.500 69 45 75 52.500 69 60 75M9 30V60M15 30L21 37.500 15 45 21 52.500 15 60M81 30V60M75 30L69 37.500 75 45 69 52.500 75 60'/%3E%3C/g%3E%3C/svg%3E") 28 round;border-bottom-width:0;background:#14110e}
@@ -66,7 +66,7 @@ main>section{position:relative}
 .niche:hover{color:#fff}:root:not(.wait) .niche:is(:hover,:focus-visible) img{position:relative;z-index:6}
 .alcove{position:relative;max-width:860px;margin:0 auto 70px}.great{font-size:32px;box-shadow:0 0 110px rgba(207,230,255,.3)}
 .arch{position:relative;display:block;width:calc(100% + 40px);margin:0 -20px}
-.shaft{position:absolute;left:-14%;width:128%;top:-140px;height:calc(100% + 260px)}.motes{position:absolute;inset:-120px 0 0;width:100%;height:calc(100% + 120px)}
+.shaft{position:absolute;left:-13%;width:126%;top:-140px;height:calc(100% + 260px)}.motes{position:absolute;inset:-120px 0 0;width:100%;height:calc(100% + 120px)}
 .motes g{animation:drift 16s ease-in-out infinite alternate}@keyframes drift{to{transform:translate(-26px,44px)}}
 .last{max-width:760px;margin:60px auto 0;font-size:28px}
 .rubble{position:absolute;bottom:0;width:min(430px,46vw);pointer-events:none}.rubble.l{left:0}.rubble.r{right:0;scale:-1 1}
@@ -78,7 +78,7 @@ main>section{position:relative}
 :root:not(.wait) .day{z-index:6}#gate .acts{position:absolute;inset:auto 16px 7%;justify-content:center}:root:not(.wait) #gate .acts{z-index:7}
 .btn{border:2px solid #a98a5c;font-size:23px;background:#2a221a}.btn:hover{background:#f0e4c6;color:#1a1612}
 :focus-visible{outline:3px solid #bcdcff;outline-offset:3px}
-@media(max-width:1000px){.wall{grid-template-columns:1fr 1fr;gap:34px 30px}.wall div:first-child{grid-column:span 2}.wall div{gap:34px}}
+@media(max-width:1000px){.shaft{left:-20px;width:calc(100% + 40px)}.wall{grid-template-columns:1fr 1fr;gap:34px 30px}.wall div:first-child{grid-column:span 2}.wall div{gap:34px}}
 @media(max-width:760px){.hall{--p:10px;padding:40px 22px 110px}.crack,.arrow{display:none}.vein path{stroke-width:1.5}.vein .halo{stroke-width:6}.niche{border-width:14px 14px 0;font-size:19px}.niche img{border-width:4px}.ledge{margin:0 -18px;padding:9px 6px 10px}.wall{gap:28px 18px}.wall div{gap:28px}.great{font-size:26px}.alcove{margin-bottom:44px}.arch{width:calc(100% + 12px);margin:0 -6px}.last{margin-top:40px;font-size:24px}}
 
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
@@ -153,12 +153,18 @@ const dark=document.getElementById('dark'),tip=document.getElementById('tip'),ro
 const calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
 const veins=[...document.querySelectorAll('.shine')];
 // The mithril catches the light wherever the staff is.
-const glint=()=>veins.forEach(v=>{const b=v.getBoundingClientRect();if(b.bottom>0&&b.top<innerHeight){v.style.setProperty('--sx',b.left+'px');v.style.setProperty('--sy',b.top+'px')}});
-const paint=(x,y,r,a)=>{root.style.setProperty('--lx',x+'px');root.style.setProperty('--ly',y+'px');glint();dark.style.background=`radial-gradient(circle at ${x}px ${y}px,transparent ${r*.3}px,rgba(6,5,4,${a}) ${r}px)`};
+let lx=innerWidth/2,ly=innerHeight/2,due=false;
+const glint=()=>{
+  due=false;
+  for(const [v,b] of veins.map(v=>[v,v.getBoundingClientRect()]))
+    if(b.bottom>0&&b.top<innerHeight){v.style.setProperty('--x',lx-b.left+'px');v.style.setProperty('--y',ly-b.top+'px')}
+};
+const soon=()=>{if(!due){due=true;requestAnimationFrame(glint)}};
+const paint=(x,y,r,a)=>{lx=x;ly=y;soon();dark.style.background=`radial-gradient(circle at ${x}px ${y}px,transparent ${r*.3}px,rgba(6,5,4,${a}) ${r}px)`};
 const wide=()=>Math.max(innerWidth,innerHeight)*.85;
 if(calm)dark.remove();
 else{
-  root.classList.add('lamp');addEventListener('scroll',glint,{passive:true});
+  root.classList.add('lamp');addEventListener('scroll',soon,{passive:true});
   const b=tip.getBoundingClientRect();
   let x=b.left+b.width/2,y=b.top+b.height/2,tx=x,ty=y,lit=false,busy=false;
   // time in ms, radius, darkness outside the light: two sputters, then the flare
