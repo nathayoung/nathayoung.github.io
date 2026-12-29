@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The photo hall | Nate Young</title>
+<meta name="description" content="Nate Young, full-stack data professional with the U.S. Space Force. App maker, photographer, hiker and mountain biker.">
+<meta property="og:title" content="Nate Young">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://nathayoung.github.io/">
+<meta name="theme-color" content="#060504">
+<meta name="robots" content="noindex">
+<script>
+// No door, no gallery: anyone who arrives another way goes back to the map.
+{let ok=location.hash==='#mellon';try{ok=ok||sessionStorage.getItem('hall')==='open';if(ok)sessionStorage.setItem('hall','open')}catch{}
+if(ok){if(location.hash)history.replaceState(null,'',location.pathname)}else location.replace('index.html#door')}
+</script>
+<link rel="icon" href="moth.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alegreya:wght@400;700&family=IM+Fell+English&display=swap" rel="stylesheet">
+<style>
+/* Uses Lord Of Maps where it is installed. If its licence allows web use, add the
+   file to fonts/ and append: , url("fonts/LordOfMaps.otf") format("opentype") */
+@font-face{font-family:"Lord Of Maps Web";src:local("Lord Of Maps"),local("LordOfMapsRegular")}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;overflow-x:clip}
+h1,h2,h3{font-weight:400;line-height:1.08;margin:0;text-wrap:balance}
+p{margin:0;max-width:62ch}
+a{color:inherit;text-underline-offset:.2em}
+img{max-width:100%}
+.in{width:min(1160px,100% - 40px);margin-inline:auto}
+.acts{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;text-decoration:none}
+
+/* The ring, and the ring fresh from the fire over anything clickable */
+html{cursor:url(cursors/ring.png) 16 16,auto;cursor:image-set(url(cursors/ring.png) 1x,url(cursors/ring@2x.png) 2x) 16 16,auto}
+a,button{cursor:url(cursors/ring-hot.png) 16 16,pointer;cursor:image-set(url(cursors/ring-hot.png) 1x,url(cursors/ring-hot@2x.png) 2x) 16 16,pointer}
+input{cursor:text}
+:root{color-scheme:dark;background:#060504}
+body{background:#1a1612;color:#f0e4c6;font:19px/1.55 Alegreya,Georgia,serif}
+.wait{overflow:hidden}
+h1,.btn,.wall a{font-family:"Lord Of Maps Web","IM Fell English",Georgia,serif}
+header{position:relative;height:min(820px,100svh);min-height:540px;overflow:hidden}
+.hallway{position:absolute;inset:0;width:100%;height:100%}
+h1{position:relative;text-align:center;font-size:clamp(50px,7.6vw,108px);padding:clamp(28px,6vh,60px) 16px 0;color:#fff;text-shadow:0 2px 18px #000,0 0 4px #000}
+#dark{position:fixed;inset:0;z-index:5;pointer-events:none;background:#060504}
+main{padding-block:44px 80px}
+main>.in>p{font-size:23px;text-align:center;margin-inline:auto}
+.wall{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:26px 22px;margin-top:44px}
+.wall a{display:flex;flex-direction:column;text-decoration:none;font-size:23px;line-height:1.2;text-align:center}
+.wall a:first-child{grid-area:span 2/span 2}
+.wall img{display:block;width:100%;height:auto;flex:1;object-fit:cover;aspect-ratio:3/2;border:6px solid #4a3a28;outline:1px solid #a98a5c;margin-bottom:12px}
+.wall a:hover{color:#fff}.wall a:hover img{border-color:#7a5836}
+.btn{border:2px solid #a98a5c;font-size:23px;background:#2a221a}.btn:hover{background:#f0e4c6;color:#1a1612}
+:focus-visible{outline:3px solid #bcdcff;outline-offset:3px}
+main .acts{justify-content:center;margin-top:52px}
+@media(max-width:760px){.wall{grid-template-columns:minmax(0,1fr)}.wall a:first-child{grid-area:auto}}
+
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
+</style>
+</head>
+<body>
+<header><svg class="hallway" viewBox="0 0 1400 800" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+<defs><radialGradient id="glow"><stop offset="0" stop-color="#fff"/><stop offset=".25" stop-color="#e3f1ff" stop-opacity=".7"/><stop offset="1" stop-color="#cfe6ff" stop-opacity="0"/></radialGradient>
+<linearGradient id="fl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8a8475"/><stop offset="1" stop-color="#15120f"/></linearGradient></defs>
+<path fill="#1d1a16" d="M0 0H1400V800H0z"/><path fill="#8d887b" d="M612 560V300A88 88 0 0 1 788 300V560z"/><path fill="#14110e" d="M655 560V400A45 45 0 0 1 745 400V560z"/>
+<path fill="url(#fl)" d="M600 556H800L1500 800H-100z"/><path stroke="#1d1a16" stroke-width="2" opacity=".55" d="M640 556L300 800M680 556L560 800M720 556L840 800M760 556L1100 800M520 584H880M420 620H980M260 676H1140M60 746H1340"/>
+<path fill="none" stroke="#6f6a60" stroke-width="14" d="M595 164Q595 64 700 46T805 164"/><path fill="#6f6a60" d="M566 150H624L612 181V543L620 560H570L578 543V181z"/><path fill="#a9a497" d="M605 181h7V543h-7z"/><path stroke="#a9a497" stroke-width="1.5" opacity=".5" d="M578 189h34M578 534h34"/><path fill="#6f6a60" d="M776 150H834L822 181V543L830 560H780L788 543V181z"/><path fill="#a9a497" d="M788 181h7V543h-7z"/><path stroke="#a9a497" stroke-width="1.5" opacity=".5" d="M788 189h34M788 534h34"/><path fill="none" stroke="#565148" stroke-width="23" d="M510 117Q510 -64 700 -96T890 117"/><path fill="#565148" d="M464 95H556L537 144V573L549 600H471L483 573V144z"/><path fill="#928c7e" d="M526 144h11V573h-11z"/><path stroke="#928c7e" stroke-width="1.6" opacity=".5" d="M483 157h54M483 560h54"/><path fill="#565148" d="M844 95H936L917 144V573L929 600H851L863 573V144z"/><path fill="#928c7e" d="M863 144h11V573h-11z"/><path stroke="#928c7e" stroke-width="1.6" opacity=".5" d="M863 157h54M863 560h54"/><path fill="none" stroke="#3f3a33" stroke-width="36" d="M380 54Q380 -250 700 -304T1020 54"/><path fill="#3f3a33" d="M307 20H453L423 97V619L442 662H318L337 619V97z"/><path fill="#7d7667" d="M406 97h17V619h-17z"/><path stroke="#7d7667" stroke-width="2.6" opacity=".5" d="M337 119h86M337 598h86"/><path fill="#3f3a33" d="M947 20H1093L1063 97V619L1082 662H958L977 619V97z"/><path fill="#7d7667" d="M977 97h17V619h-17z"/><path stroke="#7d7667" stroke-width="2.6" opacity=".5" d="M977 119h86M977 598h86"/><path fill="none" stroke="#28241f" stroke-width="59" d="M170 -34Q170 -538 700 -628T1230 -34"/><path fill="#28241f" d="M51 -90H289L240 36V690L272 760H68L100 690V36z"/><path fill="#5f594c" d="M212 36h28V690h-28z"/><path stroke="#5f594c" stroke-width="4.2" opacity=".5" d="M100 71h140M100 655h140"/><path fill="#28241f" d="M1111 -90H1349L1300 36V690L1332 760H1128L1160 690V36z"/><path fill="#5f594c" d="M1160 36h28V690h-28z"/><path stroke="#5f594c" stroke-width="4.2" opacity=".5" d="M1160 71h140M1160 655h140"/>
+<circle cx="700" cy="352" r="210" fill="url(#glow)" opacity=".75"/>
+<path fill="none" stroke="#2e2015" stroke-width="27" stroke-linecap="round" d="M706 830C698 740 712 660 700 580S706 470 697 420"/>
+<path fill="none" stroke="#7a5836" stroke-width="17" stroke-linecap="round" d="M706 830C698 740 712 660 700 580S706 470 697 420"/>
+<path fill="none" stroke="#2e2015" stroke-width="19" stroke-linecap="round" d="M697 424C650 400 642 330 676 296M699 424C752 404 764 336 730 292C716 274 694 276 690 290"/>
+<path fill="none" stroke="#7a5836" stroke-width="11" stroke-linecap="round" d="M697 424C650 400 642 330 676 296M699 424C752 404 764 336 730 292C716 274 694 276 690 290"/>
+<path fill="none" stroke="#c9a672" stroke-width="3" stroke-linecap="round" d="M694 440C702 500 692 560 696 610S700 740 701 800M662 384C652 356 656 322 672 304"/>
+<path id="tip" fill="#fff" stroke="#bcdcff" stroke-width="3" d="M702 312L724 350 702 398 680 350z"/><path fill="none" stroke="#bcdcff" stroke-width="2" d="M680 350H724M702 312V398"/>
+</svg><h1>The Photo Hall</h1></header>
+<main><div class="in"><p>The rocks came down behind you, so take your time.</p>
+<div class="wall"><a href="https://www.flickr.com/photos/nathayoung/55722229900/"><img src="photos/sunlit-peak.jpg" width="1024" height="683" loading="lazy" alt="Low sun lighting a snowy peak under pink clouds"><span>Last light</span></a>
+<a href="https://www.flickr.com/photos/nathayoung/55722230750/"><img src="photos/deer.jpg" width="1024" height="683" loading="lazy" alt="A deer among aspens, looking at the camera"><span>Deer in the aspens</span></a>
+<a href="https://www.flickr.com/photos/nathayoung/55678015947/"><img src="photos/pikes-peak.jpg" width="1024" height="683" loading="lazy" alt="Snow-dusted slopes of Pikes Peak under grey cloud"><span>Pikes Peak</span></a>
+<a href="https://www.flickr.com/photos/nathayoung/55720844442/"><img src="photos/road.jpg" width="1024" height="683" loading="lazy" alt="A dirt road running to distant snowy mountains"><span>The long road</span></a>
+<a href="https://www.flickr.com/photos/nathayoung/55721955018/"><img src="photos/snowy-lake.jpg" width="1024" height="683" loading="lazy" alt="A snow-covered clearing below a misty ridge in Rocky Mountain National Park"><span>Rocky Mountain National Park</span></a>
+<a href="https://www.flickr.com/photos/nathayoung/55721948753/"><img src="photos/lone-pine.jpg" width="1024" height="683" loading="lazy" alt="A lone pine with Pikes Peak in the distance"><span>Lone pine</span></a>
+<a href="https://www.flickr.com/photos/nathayoung/55720850747/"><img src="photos/valley.jpg" width="1024" height="683" loading="lazy" alt="A golden winter valley under blowing cloud in Rocky Mountain National Park"><span>Valley floor</span></a>
+<a href="https://www.flickr.com/photos/nathayoung/55722227660/"><img src="photos/cloud-ridge.jpg" width="1024" height="683" loading="lazy" alt="Cloud spilling over a dark ridge in Rocky Mountain National Park"><span>Over the ridge</span></a>
+<a href="https://www.flickr.com/photos/nathayoung/55679004716/"><img src="photos/bird.jpg" width="1024" height="683" loading="lazy" alt="A small bird perched on a broken branch"><span>The lookout</span></a>
+<a href="https://www.flickr.com/photos/nathayoung/55722019829/"><img src="photos/sandstone.jpg" width="1024" height="683" loading="lazy" alt="Bare branches in front of a sandstone outcrop"><span>Sandstone</span></a>
+<a href="https://www.flickr.com/photos/nathayoung/55679169679/"><img src="photos/through-pines.jpg" width="1024" height="683" loading="lazy" alt="Pikes Peak framed by evergreens"><span>Through the trees</span></a>
+<a href="https://www.flickr.com/photos/nathayoung/55679411380/"><img src="photos/night-sky.jpg" width="1024" height="683" loading="lazy" alt="Stars in a dark sky with thin cloud"><span>Night sky</span></a></div>
+<div class="acts"><a class="btn" href="https://www.flickr.com/photos/nathayoung/">Go on to Flickr</a><a class="btn" href="index.html">Climb back to the map</a></div></div></main>
+<noscript><style>#dark{display:none}</style></noscript><div id="dark"></div>
+<script>
+{
+const dark=document.getElementById('dark'),tip=document.getElementById('tip'),root=document.documentElement;
+const calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const paint=(x,y,r,a)=>dark.style.background=`radial-gradient(circle at ${x}px ${y}px,transparent ${r*.3}px,rgba(6,5,4,${a}) ${r}px)`;
+const wide=()=>Math.max(innerWidth,innerHeight)*.85;
+if(calm)dark.remove();
+else{
+  const b=tip.getBoundingClientRect();
+  let x=b.left+b.width/2,y=b.top+b.height/2,tx=x,ty=y,lit=false,busy=false;
+  // time in ms, radius, darkness outside the light: two sputters, then the flare
+  const K=[[0,0,1],[1000,0,1],[1090,120,1],[1200,35,1],[1420,30,1],[1500,190,1],[1640,80,1],[2000,110,1],[3300,2.2*wide(),1],[4300,wide(),.5]];
+  const t0=performance.now();
+  scrollTo(0,0);root.classList.add('wait');
+  const follow=()=>{
+    x+=(tx-x)*.14;y+=(ty-y)*.14;paint(x,y,wide(),.5);
+    if(Math.abs(tx-x)+Math.abs(ty-y)>1)requestAnimationFrame(follow);else busy=false;
+  };
+  const go=(a,b)=>{tx=a;ty=b;if(lit&&!busy){busy=true;requestAnimationFrame(follow)}};
+  const strike=now=>{
+    const t=now-t0;let i=K.findIndex(k=>k[0]>t);
+    if(i<0){lit=true;root.classList.remove('wait');go(tx,ty);return}
+    i=Math.max(1,i);const [a,r,d]=K[i-1],[b2,r2,d2]=K[i],p=Math.max(0,(t-a)/(b2-a)),e=p*p*(3-2*p);
+    if(t>2000)root.classList.remove('wait');
+    paint(x,y,r+(r2-r)*e,d+(d2-d)*e);requestAnimationFrame(strike);
+  };
+  paint(x,y,0,1);requestAnimationFrame(strike);
+  // Never leave anyone in the dark if the animation stalls.
+  setTimeout(()=>{if(!lit){root.classList.remove('wait');dark.remove()}},8000);
+  addEventListener('pointermove',e=>{if(e.pointerType==='mouse')go(e.clientX,e.clientY)});
+  addEventListener('scroll',()=>{if(!matchMedia('(hover:hover)').matches)go(innerWidth/2,innerHeight*.45)},{passive:true});
+  addEventListener('resize',()=>{if(lit)go(innerWidth/2,innerHeight*.45)});
+}
+}
+</script>
+</body>
+</html>
