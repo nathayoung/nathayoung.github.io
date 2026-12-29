@@ -37,7 +37,12 @@ img{max-width:100%}
 /* A sword that glows blue over anything clickable */
 html{cursor:url(cursors/sword.png) 4 4,auto;cursor:image-set(url(cursors/sword.png) 1x,url(cursors/sword@2x.png) 2x) 4 4,auto}
 a,button,#rocks{cursor:url(cursors/sword-glow.png) 4 4,pointer;cursor:image-set(url(cursors/sword-glow.png) 1x,url(cursors/sword-glow@2x.png) 2x) 4 4,pointer}
-input{cursor:text}
+/* A quill for writing, and a rocket in the High Watch that lights its engines over a button */
+input{cursor:url(cursors/quill.png) 3 45,text;cursor:image-set(url(cursors/quill.png) 1x,url(cursors/quill@2x.png) 2x) 3 45,text}
+#watch{cursor:url(cursors/rocket.png) 4 4,auto;cursor:image-set(url(cursors/rocket.png) 1x,url(cursors/rocket@2x.png) 2x) 4 4,auto}
+#watch :is(a,button){cursor:url(cursors/rocket-lit.png) 4 4,pointer;cursor:image-set(url(cursors/rocket-lit.png) 1x,url(cursors/rocket-lit@2x.png) 2x) 4 4,pointer}
+#watch :is(a,button):hover{animation:burn .24s step-end infinite}
+@keyframes burn{50%{cursor:url(cursors/rocket-lit2.png) 4 4,pointer;cursor:image-set(url(cursors/rocket-lit2.png) 1x,url(cursors/rocket-lit2@2x.png) 2x) 4 4,pointer}}
 :root{color-scheme:light;--p:#d6bb84;--ink:#2c1d10;--red:#8c1c10}
 body{background:var(--p) radial-gradient(#bd9c5f 1px,transparent 1.4px) 0 0/19px 23px;color:var(--ink);font:19px/1.55 Alegreya,Georgia,serif}
 h1,h2,h3,.btn,svg text{font-family:"Lord Of Maps Web","IM Fell English",Georgia,serif}
