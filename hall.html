@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>The photo hall | Nate Young</title>
-<meta name="description" content="Nate Young, full-stack data professional with the U.S. Space Force. App maker, photographer, hiker and mountain biker.">
+<meta name="description" content="Nate Young, U.S. Space Force officer. App maker, photographer, hiker and mountain biker.">
 <meta property="og:title" content="Nate Young">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://nathayoung.github.io/">
@@ -34,9 +34,9 @@ img{max-width:100%}
 .acts{display:flex;flex-wrap:wrap;gap:12px}
 .btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;text-decoration:none}
 
-/* The ring, and the ring fresh from the fire over anything clickable */
-html{cursor:url(cursors/ring.png) 16 16,auto;cursor:image-set(url(cursors/ring.png) 1x,url(cursors/ring@2x.png) 2x) 16 16,auto}
-a,button{cursor:url(cursors/ring-hot.png) 16 16,pointer;cursor:image-set(url(cursors/ring-hot.png) 1x,url(cursors/ring-hot@2x.png) 2x) 16 16,pointer}
+/* A sword that glows blue over anything clickable */
+html{cursor:url(cursors/sword.png) 4 4,auto;cursor:image-set(url(cursors/sword.png) 1x,url(cursors/sword@2x.png) 2x) 4 4,auto}
+a,button{cursor:url(cursors/sword-glow.png) 4 4,pointer;cursor:image-set(url(cursors/sword-glow.png) 1x,url(cursors/sword-glow@2x.png) 2x) 4 4,pointer}
 input{cursor:text}
 :root{color-scheme:dark;background:#060504}
 body{background:#1a1612;color:#f0e4c6;font:19px/1.55 Alegreya,Georgia,serif}
@@ -48,15 +48,15 @@ h1{position:relative;text-align:center;font-size:clamp(50px,7.6vw,108px);padding
 #dark{position:fixed;inset:0;z-index:5;pointer-events:none;background:#060504}
 main{padding-block:44px 80px}
 main>.in>p{font-size:23px;text-align:center;margin-inline:auto}
-.wall{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:26px 22px;margin-top:44px}
-.wall a{display:flex;flex-direction:column;text-decoration:none;font-size:23px;line-height:1.2;text-align:center}
-.wall a:first-child{grid-area:span 2/span 2}
-.wall img{display:block;width:100%;height:auto;flex:1;object-fit:cover;aspect-ratio:3/2;border:6px solid #4a3a28;outline:1px solid #a98a5c;margin-bottom:12px}
+.wall{width:min(1440px,100vw - 40px);margin:48px 0 0 50%;transform:translateX(-50%);display:grid;grid-template-columns:1.72fr 1.15fr 1fr;gap:28px}
+.wall div{display:flex;flex-direction:column;justify-content:space-between;gap:26px}
+.wall a{text-decoration:none;font-size:22px;line-height:1.2;text-align:center}
+.wall img{display:block;width:100%;height:auto;border:6px solid #4a3a28;outline:1px solid #a98a5c;margin-bottom:10px}
 .wall a:hover{color:#fff}.wall a:hover img{border-color:#7a5836}
 .btn{border:2px solid #a98a5c;font-size:23px;background:#2a221a}.btn:hover{background:#f0e4c6;color:#1a1612}
 :focus-visible{outline:3px solid #bcdcff;outline-offset:3px}
 main .acts{justify-content:center;margin-top:52px}
-@media(max-width:760px){.wall{grid-template-columns:minmax(0,1fr)}.wall a:first-child{grid-area:auto}}
+@media(max-width:760px){.wall{grid-template-columns:1.12fr 1fr;gap:18px 14px}.wall div:first-child{grid-column:span 2}.wall div{gap:18px}.wall a{font-size:19px}.wall div+div img{border-width:4px}}
 
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
 </style>
@@ -77,18 +77,23 @@ main .acts{justify-content:center;margin-top:52px}
 <path id="tip" fill="#fff" stroke="#bcdcff" stroke-width="3" d="M702 312L724 350 702 398 680 350z"/><path fill="none" stroke="#bcdcff" stroke-width="2" d="M680 350H724M702 312V398"/>
 </svg><h1>The Photo Hall</h1></header>
 <main><div class="in"><p>The rocks came down behind you, so take your time.</p>
-<div class="wall"><a href="https://www.flickr.com/photos/nathayoung/55722229900/"><img src="photos/sunlit-peak.jpg" width="1024" height="683" loading="lazy" alt="Low sun lighting a snowy peak under pink clouds"><span>Last light</span></a>
-<a href="https://www.flickr.com/photos/nathayoung/55722230750/"><img src="photos/deer.jpg" width="1024" height="683" loading="lazy" alt="A deer among aspens, looking at the camera"><span>Deer in the aspens</span></a>
+<div class="wall"><div><a href="https://www.flickr.com/photos/nathayoung/55722229900/"><img src="photos/sunlit-peak.jpg" width="1024" height="683" loading="lazy" alt="Low sun lighting a snowy peak under pink clouds"><span>Last light</span></a>
 <a href="https://www.flickr.com/photos/nathayoung/55678015947/"><img src="photos/pikes-peak.jpg" width="1024" height="683" loading="lazy" alt="Snow-dusted slopes of Pikes Peak under grey cloud"><span>Pikes Peak</span></a>
-<a href="https://www.flickr.com/photos/nathayoung/55720844442/"><img src="photos/road.jpg" width="1024" height="683" loading="lazy" alt="A dirt road running to distant snowy mountains"><span>The long road</span></a>
-<a href="https://www.flickr.com/photos/nathayoung/55721955018/"><img src="photos/snowy-lake.jpg" width="1024" height="683" loading="lazy" alt="A snow-covered clearing below a misty ridge in Rocky Mountain National Park"><span>Rocky Mountain National Park</span></a>
-<a href="https://www.flickr.com/photos/nathayoung/55721948753/"><img src="photos/lone-pine.jpg" width="1024" height="683" loading="lazy" alt="A lone pine with Pikes Peak in the distance"><span>Lone pine</span></a>
 <a href="https://www.flickr.com/photos/nathayoung/55720850747/"><img src="photos/valley.jpg" width="1024" height="683" loading="lazy" alt="A golden winter valley under blowing cloud in Rocky Mountain National Park"><span>Valley floor</span></a>
+<a href="https://www.flickr.com/photos/nathayoung/55679411380/"><img src="photos/night-sky.jpg" width="1024" height="683" loading="lazy" alt="Stars in a dark sky with thin cloud"><span>Night sky</span></a>
+<a href="https://www.flickr.com/photos/nathayoung/55720844442/"><img src="photos/road.jpg" width="1024" height="683" loading="lazy" alt="A dirt road running to distant snowy mountains"><span>The long road</span></a></div>
+<div><a href="https://www.flickr.com/photos/nathayoung/55722230750/"><img src="photos/deer.jpg" width="1024" height="683" loading="lazy" alt="A deer among aspens, looking at the camera"><span>Deer in the aspens</span></a>
+<a href="https://www.flickr.com/photos/nathayoung/55721814936/"><img src="photos/misty-crag.jpg" width="683" height="1024" loading="lazy" alt="A granite crag fading into mist above the pines"><span>Misty crag</span></a>
 <a href="https://www.flickr.com/photos/nathayoung/55722227660/"><img src="photos/cloud-ridge.jpg" width="1024" height="683" loading="lazy" alt="Cloud spilling over a dark ridge in Rocky Mountain National Park"><span>Over the ridge</span></a>
-<a href="https://www.flickr.com/photos/nathayoung/55679004716/"><img src="photos/bird.jpg" width="1024" height="683" loading="lazy" alt="A small bird perched on a broken branch"><span>The lookout</span></a>
 <a href="https://www.flickr.com/photos/nathayoung/55722019829/"><img src="photos/sandstone.jpg" width="1024" height="683" loading="lazy" alt="Bare branches in front of a sandstone outcrop"><span>Sandstone</span></a>
+<a href="https://www.flickr.com/photos/nathayoung/55721948753/"><img src="photos/lone-pine.jpg" width="1024" height="683" loading="lazy" alt="A lone pine with Pikes Peak in the distance"><span>Lone pine</span></a>
+<a href="https://www.flickr.com/photos/nathayoung/55679004716/"><img src="photos/bird.jpg" width="1024" height="683" loading="lazy" alt="A small bird perched on a broken branch"><span>The lookout</span></a></div>
+<div><a href="https://www.flickr.com/photos/nathayoung/55721814501/"><img src="photos/snowy-trail.jpg" width="683" height="1024" loading="lazy" alt="A snowy path climbing between tall pines"><span>Up the trail</span></a>
+<a href="https://www.flickr.com/photos/nathayoung/55721955018/"><img src="photos/snowy-lake.jpg" width="1024" height="683" loading="lazy" alt="A snow-covered clearing below a misty ridge in Rocky Mountain National Park"><span>Rocky Mountain National Park</span></a>
+<a href="https://www.flickr.com/photos/nathayoung/55722223705/"><img src="photos/open-field.jpg" width="683" height="1024" loading="lazy" alt="A dry field below a dark blue mountain"><span>Open field</span></a>
 <a href="https://www.flickr.com/photos/nathayoung/55679169679/"><img src="photos/through-pines.jpg" width="1024" height="683" loading="lazy" alt="Pikes Peak framed by evergreens"><span>Through the trees</span></a>
-<a href="https://www.flickr.com/photos/nathayoung/55679411380/"><img src="photos/night-sky.jpg" width="1024" height="683" loading="lazy" alt="Stars in a dark sky with thin cloud"><span>Night sky</span></a></div>
+<a href="https://www.flickr.com/photos/nathayoung/55721953958/"><img src="photos/snowbank.jpg" width="683" height="1024" loading="lazy" alt="Deep snow in front of tall evergreens"><span>Snowbank</span></a></div>
+</div>
 <div class="acts"><a class="btn" href="https://www.flickr.com/photos/nathayoung/">Go on to Flickr</a><a class="btn" href="index.html">Climb back to the map</a></div></div></main>
 <noscript><style>#dark{display:none}</style></noscript><div id="dark"></div>
 <script>
