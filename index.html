@@ -92,7 +92,9 @@ button.btn{color:var(--ink);min-height:52px}button:disabled{opacity:.55;cursor:i
 /* The High Watch is ink on paper by day; bringing out the moon turns it to night */
 #watch{position:relative}#watch>*{position:relative}#watch .two{align-items:center}
 #watch::before{content:"";position:absolute;inset:0;background:#0f1833;opacity:0;transition:opacity 1.4s;-webkit-mask-image:linear-gradient(#0000,#000 34px,#000 calc(100% - 60px),#0000);mask-image:linear-gradient(#0000,#000 34px,#000 calc(100% - 60px),#0000)}
-:where(#watch *){transition:color 1.4s,fill 1.4s,stroke 1.4s,background-color 1.4s,border-color 1.4s}
+/* the scenery fades slowly; the button answers at once and keeps its size */
+#watch>*,#watch h2{transition:color 1.4s}:where(#watch) :is(path,circle,ellipse){transition:fill 1.4s,stroke 1.4s}
+#rise{min-width:250px;justify-content:center;user-select:none;-webkit-user-select:none;touch-action:manipulation;transition:background-color .25s,color .25s,border-color .25s}
 #watch.lit::before{opacity:1}
 #watch.lit>*{--p:#0f1833;--ink:#dce6ff;color:#e6edff}#watch.lit h2{color:#fff}
 #watch.lit .btn{background:#1d2a52;color:#fff}#watch.lit .btn:hover{background:#dce6ff;color:#0f1833}#watch.lit .btn:focus-visible{outline-color:#9ec5ff}
@@ -100,9 +102,11 @@ button.btn{color:var(--ink);min-height:52px}button:disabled{opacity:.55;cursor:i
 .moon .disc{fill:var(--p);stroke-width:2}.moon .shine{fill:#cfe0ff;stroke:none;opacity:0;transition:opacity 1.6s}
 .lit .orb{stroke:#8fb7ff}.lit .disc{fill:#e9eefc;stroke:none}.lit .moon .h{stroke:#8d9ac0}.lit .shine{opacity:.22}
 .secret{margin-top:26px;min-height:112px}.runes{max-width:460px}
-.runes path{stroke:#f4f9ff;stroke-width:1.5;stroke-dasharray:1;stroke-dashoffset:1;opacity:0;transition:stroke-dashoffset .9s calc(.9s + var(--i)*.16s),opacity .1s calc(.9s + var(--i)*.16s)}
-.runes .halo{stroke:#6fa8ff;stroke-width:5}
-.lit .runes path{stroke-dashoffset:0;opacity:1}.lit .runes .halo{opacity:.32}
+.runes path{--o:1;stroke:#f4f9ff;stroke-width:1.5;stroke-dasharray:1;opacity:0;transition:none}
+.runes .halo{--o:.32;stroke:#6fa8ff;stroke-width:5}
+/* an animation, not a transition: it always starts clean and stops at once, however fast the button is clicked */
+.lit .runes path{opacity:var(--o);animation:carve .9s calc(.9s + var(--i)*.16s) backwards}
+@keyframes carve{from{stroke-dashoffset:1;opacity:0}1%{opacity:var(--o)}to{stroke-dashoffset:0;opacity:var(--o)}}
 #motto{margin-top:8px;font-size:21px}.own{font-size:16px;margin:30px auto 0;padding-inline:20px}
 @media(max-width:480px){h1{font-size:11.5vw}}
 @media(max-width:760px){.secret{min-height:0;height:0;margin-top:0;overflow:hidden;transition:height .8s}.lit .secret{height:150px;padding-top:22px}}
